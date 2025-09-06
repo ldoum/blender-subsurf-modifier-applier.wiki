@@ -438,4 +438,7 @@ Pass 1.
 Modifier applied.
 
 1242am
-Case 4 won't
+Case 4 won't apply modifiers for more than 1 object.
+
+101am
+Needed to add this line bpy.context.view_layer.objects.active = obj to make the object active before applying the modifier.
