@@ -436,3 +436,6 @@ bpy.ops.object.modifier_apply(modifier=tag)
 1215am
 Pass 1.
 Modifier applied.
+
+1242am
+Case 4 won't
