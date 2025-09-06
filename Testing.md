@@ -1,8 +1,5 @@
 9/2/2025 Tuesday
 
-
-
-
 1123pm
 #basic functions for mirror and subdivision
 
@@ -421,3 +418,21 @@ Passed. I shouldn’t have omitted the .get function in favor of direct indexing
 
 738am
 This MVP is better now. Not only can it add a modifier, it deletes one or a list of modifiers as well.
+
+1209am 9/6/2025
+Added new feature to apply existing modifier
+
+Fail 1.
+Python: Traceback (most recent call last):
+  File "C:\Users\Home Base\Documents\Animation\Youtuber\The Boys\supe_crashout.blend\Neuman", line 395, in <module>
+AttributeError: 'Object' object has no attribute 'modifier_apply'
+
+#dont use
+obj.modifier_apply(modifier=tag)
+
+#add this
+bpy.ops.object.modifier_apply(modifier=tag)
+
+1215am
+Pass 1.
+Modifier applied.
