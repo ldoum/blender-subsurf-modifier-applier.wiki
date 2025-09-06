@@ -442,3 +442,6 @@ Case 4 won't apply modifiers for more than 1 object.
 
 101am
 Needed to add this line bpy.context.view_layer.objects.active = obj to make the object active before applying the modifier.
+
+130am
+Decided to add a feature of applying all mods in a batch of objects. The code worked on the first try!!!
